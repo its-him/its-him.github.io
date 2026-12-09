@@ -342,3 +342,35 @@ body.theme-dark .section-header h2::after {
 body.theme-dark .stat-box {
 	box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
 }
+
+/* HEFE hero image: no gap under the image, credit line below */
+.research-hero .image-overlay picture,
+.research-hero .image-overlay img { display: block; width: 100%; height: auto; margin: 0; }
+.research-hero .hero-credit { margin: 0.75em 0 0; font-size: 0.8em; line-height: 1.5; color: #888; text-align: center; }
+body.theme-dark .research-hero .hero-credit { color: #9fb0c8; }
+
+/* ===== Research highlights ===== */
+.highlights .hl { margin: 0 0 3.5em; padding-bottom: 3em; border-bottom: 1px solid rgba(0, 0, 0, 0.08); }
+.highlights .hl:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+.highlights .hl-side { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5em; align-items: center; }
+.highlights .hl-text h3 { font-size: 1.3em; font-weight: 600; margin-bottom: 0.6em; line-height: 1.3; }
+.highlights .hl-text p { text-align: left; margin-bottom: 0.8em; }
+.highlights .hl-ref { font-weight: 600; }
+.highlights .hl-ref a { border-bottom-color: currentColor; }
+.highlights .hl-fig { margin: 1.5em 0 0; }
+.highlights .hl-side .hl-fig { margin: 0; }
+.highlights .hl-fig a { border-bottom: 0; display: block; }
+.highlights .hl-fig img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12); background: #fff; }
+.highlights .hl-fig figcaption { font-size: 0.8em; line-height: 1.5; margin-top: 0.6em; color: #5a5a5a; text-align: center; }
+.highlights .hl-wide .hl-fig + .hl-fig img { max-width: 720px; margin: 0 auto; }
+body:not(.theme-dark) .highlights .hl-text h3 { color: #1f4f75; }
+body.theme-dark .highlights .hl { border-bottom-color: rgba(190, 205, 229, 0.16); }
+body.theme-dark .highlights .hl-text h3 { color: #a9d6f5; }
+body.theme-dark .highlights .hl-fig figcaption { color: #b8c4d6; }
+@media screen and (max-width: 980px) {
+	.highlights .hl-side { grid-template-columns: minmax(0, 1fr); gap: 1.5em; }
+}
+
+/* Research page banner: wide, shorter crop of the HEFE image */
+.research-hero .image-overlay img { aspect-ratio: 3 / 1; height: auto; object-fit: cover; object-position: center 50%; }
+@media screen and (max-width: 736px) { .research-hero .image-overlay img { aspect-ratio: 2 / 1; } }

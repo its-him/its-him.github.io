@@ -608,3 +608,89 @@ body.theme-dark.nav-open #navToggle .fas {
 		color: #d7e3f6 !important;
 	}
 }
+
+/* Profile photo served via <picture>: keep it square inside the round frame */
+.spotlight .image picture { display: block; line-height: 0; }
+.spotlight .image img { height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
+
+/* Phones: keep the name on one line, clear of the scroll arrow */
+@media screen and (max-width: 480px) {
+	.hero-title { font-size: 1.7em; white-space: nowrap; top: 42%; }
+}
+
+/* ===== News list (home page) ===== */
+.news-list { list-style: none; margin: 0 auto 2em; padding: 0; max-width: 46em; text-align: left; }
+.news-list li { display: grid; grid-template-columns: 6.5em 1fr; gap: 0 1.25em; padding: 0.9em 0; border-bottom: 1px solid rgba(0, 0, 0, 0.08); }
+.news-list li:last-child { border-bottom: 0; }
+.news-date { font-weight: 600; color: #2b6a99; white-space: nowrap; }
+.news-text { line-height: 1.6; }
+.news-actions { justify-content: center; }
+@media screen and (max-width: 480px) {
+	.news-list li { grid-template-columns: 1fr; }
+	.news-date { font-size: 0.85em; }
+}
+body.theme-dark .news-list li { border-bottom-color: rgba(190, 205, 229, 0.16); }
+body.theme-dark .news-date { color: #8cc9f0; }
+
+/* ===== Publications page ===== */
+.pubs .pub-intro { max-width: 46em; margin: 0 auto 2.5em; text-align: center; }
+.pub-group { max-width: 52em; margin: 0 auto 3em; }
+.pub-group h3 { font-size: 1.25em; font-weight: 600; border-bottom: 2px solid #8cc9f0; padding-bottom: 0.35em; margin-bottom: 1em; }
+.pub-count { font-size: 0.75em; font-weight: 600; color: #2b6a99; background: #e8f2fa; border-radius: 1em; padding: 0.1em 0.6em; margin-left: 0.4em; vertical-align: 0.15em; }
+.pub-list { margin: 0; padding-left: 1.6em; }
+.pub-list li { margin-bottom: 1.2em; padding-left: 0.3em; line-height: 1.5; }
+.pub-list .pub-title { display: block; font-weight: 600; color: #1f4f75; border-bottom: 0; text-decoration: none; }
+.pub-list .pub-title:hover { text-decoration: underline; }
+.pub-list .pub-authors, .pub-list .pub-venue { display: block; font-size: 0.9em; }
+.pub-list .pub-venue { font-style: italic; color: #555; }
+body.theme-dark .pub-list .pub-title { color: #a9d6f5; }
+body.theme-dark .pub-list .pub-venue { color: #b8c4d6; }
+body.theme-dark .pub-count { background: rgba(140, 201, 240, 0.15); color: #a9d6f5; }
+
+/* ===== Readability: darker text and normal weight in the content card (light mode) ===== */
+#main { font-weight: 400; }
+body:not(.theme-dark) #main { color: #3b3b3b; }
+body:not(.theme-dark) #main .description,
+body:not(.theme-dark) #main .contact-resume p,
+body:not(.theme-dark) #main .research-card p,
+body:not(.theme-dark) #main .facility-card p,
+body:not(.theme-dark) #main .skill-category li { color: #3b3b3b; }
+body:not(.theme-dark) .section-title,
+body:not(.theme-dark) .section-title i,
+body:not(.theme-dark) .contact-resume h3,
+body:not(.theme-dark) .contact-resume i,
+body:not(.theme-dark) .contact-resume a,
+body:not(.theme-dark) .resume-header .degree,
+body:not(.theme-dark) .institution,
+body:not(.theme-dark) .facility-card h4,
+body:not(.theme-dark) .skill-category h4,
+body:not(.theme-dark) .research-list strong,
+body:not(.theme-dark) .stat-number,
+body:not(.theme-dark) .research-card h3,
+body:not(.theme-dark) .research-card-icon,
+body:not(.theme-dark) .section-header h2 { color: #2b6a99; }
+body:not(.theme-dark) .resume-header .date { color: #1f4f75; background: #e3eff8; }
+body:not(.theme-dark) .research-hero .hero-credit { color: #5a5a5a; }
+/* footer text on the gradient */
+body:not(.theme-dark) #footer { color: rgba(255, 255, 255, 0.92); }
+body:not(.theme-dark) #footer a { color: #ffffff; }
+/* CV page: no empty white band above the first grey section */
+#main > .resume-section:first-child { margin-top: 0; background: transparent; border-left: 0; }
+
+/* Bold own name in author lists */
+body:not(.theme-dark) #main .pub-list .pub-authors strong { color: #111111; font-weight: 700; }
+body.theme-dark #main .pub-list .pub-authors strong { color: #ffffff; font-weight: 700; }
+/* Primary buttons: readable white-on-blue (light mode) */
+body:not(.theme-dark) #main .button.primary { background-color: #2b6a99; box-shadow: none; color: #ffffff !important; }
+body:not(.theme-dark) #main .button.primary:hover { background-color: #1f4f75; }
+body:not(.theme-dark) #main .button:not(.primary) { color: #2b2b2b !important; box-shadow: inset 0 0 0 1px #b9c3cf; }
+body:not(.theme-dark) #footer p,
+body:not(.theme-dark) #footer dd,
+body:not(.theme-dark) #footer .copyright { color: rgba(255, 255, 255, 0.92); }
+body.theme-dark #main .button.primary { background-color: #3d7fb3; color: #ffffff !important; box-shadow: none; }
+body.theme-dark #main .button.primary:hover { background-color: #4a8fc4; }
+
+/* Home banner credit line (HEFE image) */
+.hero-banner .hero-credit { position: absolute; right: 0.8em; bottom: 0.5em; margin: 0; max-width: 70%; font-size: 0.6em; line-height: 1.4; color: rgba(255, 255, 255, 0.85); text-align: right; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8); pointer-events: none; z-index: 2; }
+.hero-title { text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75), 0 0 2px rgba(0, 0, 0, 0.6); }
+@media screen and (max-width: 480px) { .hero-banner .hero-credit { font-size: 0.5em; max-width: 90%; } }

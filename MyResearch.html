@@ -8,10 +8,18 @@
 	<head>
 		<title>My Research - Himanshu Tyagi</title>
 		<meta charset="utf-8" />
-		<meta name="description" content="Research in observational astronomy, protostellar jets, and chemical evolution at TIFR using JWST, ALMA, and uGMRT." />
-		<meta name="keywords" content="research, astronomy, protostars, jets, JWST, ALMA" />
+		<meta name="description" content="Research of Himanshu Tyagi (University of Toledo): protostellar jets, winds and ice chemistry with JWST, ALMA and uGMRT." />
+		<meta name="keywords" content="research, astronomy, protostars, jets, ices, JWST, ALMA, uGMRT" />
 		<meta name="author" content="Himanshu Tyagi" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="canonical" href="https://its-him.github.io/MyResearch.html" />
+		<link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="My Research - Himanshu Tyagi" />
+		<meta property="og:description" content="Research of Himanshu Tyagi (University of Toledo): protostellar jets, winds and ice chemistry with JWST, ALMA and uGMRT." />
+		<meta property="og:url" content="https://its-him.github.io/MyResearch.html" />
+		<meta property="og:image" content="https://its-him.github.io/images/hefe-omc2@1200.jpg" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -38,6 +46,7 @@
 				<ul>
 					<li><a href="index.html">Home</a></li>
 					<li><a href="MyResearch.html" class="active">Research</a></li>
+					<li><a href="publications.html">Publications</a></li>
 					<li><a href="cv.html">CV</a></li>
 				</ul>
 			</nav>
@@ -47,8 +56,9 @@
 				<!-- Research Hero -->
 				<section class="main research-hero">
 					<div class="image-overlay">
-						<img src="images/STScI-01HYGKCPCFZDQZWBJ8M29JRSD4.webp" alt="Protostellar research visualization - JWST observations" class="image fit" loading="lazy" />
+						<picture><source type="image/webp" srcset="images/hefe-omc2@800.webp 800w, images/hefe-omc2@1200.webp 1200w, images/hefe-omc2@1920.webp 1920w" sizes="(max-width: 980px) 100vw, 900px"><img src="images/hefe-omc2@1200.jpg" srcset="images/hefe-omc2@800.jpg 800w, images/hefe-omc2@1200.jpg 1200w, images/hefe-omc2@1920.jpg 1920w" sizes="(max-width: 980px) 100vw, 900px" alt="JWST image of young stars at every stage of formation in OMC-2/3, Orion, from the HEFE program" class="image fit" width="1920" height="1129" decoding="async" /></picture>
 					</div>
+					<p class="hero-credit">Young stars at every stage of formation in OMC-2/3 (Orion), imaged by JWST for the HEFE program. Credit: ESA/Webb, NASA &amp; CSA, T. Megeath, M. Zamani (ESA/Webb).</p>
 				</section>
 
 				<!-- Overview -->
@@ -59,22 +69,51 @@
 					</header>
 				</section>
 
-				<!-- Research Statistics -->
-				<section class="main">
-					<div class="research-stats">
-						<div class="stat-box">
-							<span class="stat-number">20+</span>
-							<span class="stat-label">Publications</span>
+				<!-- Research Highlights -->
+				<section class="main highlights">
+					<header class="section-header">
+						<h2>Research Highlights</h2>
+					</header>
+
+					<article class="hl hl-side">
+						<figure class="hl-fig">
+								<a href="images/highlights/h2-winds.jpg" target="_blank" rel="noopener" title="Open full size"><picture><source type="image/webp" srcset="images/highlights/h2-winds.webp"><img src="images/highlights/h2-winds.jpg" alt="JWST line maps of four H2 transitions in five protostars, showing narrower high-excitation emission inside wider low-excitation emission" width="1400" height="1364" loading="lazy" decoding="async"></picture></a>
+								<figcaption>H<sub>2</sub> 0–0 S(11), S(5), S(3) and S(1) maps of five protostars. Figure 1 of Tyagi et al. 2026, ApJ, 1009, 151 (CC BY 4.0).</figcaption>
+							</figure>
+						<div class="hl-text">
+							<h3>Layered molecular winds across the protostellar mass range</h3>
+							<p>With JWST NIRSpec and MIRI integral-field spectroscopy of five young protostars spanning 0.2 to 10<sup>4</sup>&nbsp;L<sub>&#9737;</sub>, we found that H<sub>2</sub> winds are stratified like an onion: lines with higher excitation energy trace more collimated, faster gas, and wind speed rises with the protostar&rsquo;s luminosity. These properties match magnetohydrodynamic disk-wind models. A tentative rotation signature in IRAS&nbsp;16253 points to a launch radius of about 4&nbsp;au, and a collimated H<sub>2</sub> jet in HOPS&nbsp;370 suggests that molecular jets follow accretion rate more closely than age.</p>
+							<p class="hl-ref"><a href="https://doi.org/10.3847/1538-4357/ae9760" target="_blank" rel="noopener">Tyagi et al. 2026, ApJ, 1009, 151</a></p>
 						</div>
-						<div class="stat-box">
-							<span class="stat-number">6+</span>
-							<span class="stat-label">Facilities</span>
+					</article>
+
+					<article class="hl hl-wide">
+						<div class="hl-text">
+							<h3>Mapping ices around the protostar HOPS 370</h3>
+							<p>JWST&rsquo;s 2.8&ndash;28&nbsp;&micro;m spectrum of the intermediate-mass protostar HOPS&nbsp;370 (OMC2-FIR3) gives a full inventory of its gas and ice. We made the first maps of the key ices (H<sub>2</sub>O, CO<sub>2</sub>, <sup>13</sup>CO<sub>2</sub>, CO and OCN<sup>&minus;</sup>) at about 80&nbsp;au resolution. They reveal a clumpy, irregular envelope with an opacity hole &mdash; a deficit of ice and dust along the line of sight to a shocked knot in the jet &mdash; and crystalline water ice around it: evidence that the luminous protostar heats and processes ice near the outflow cavity wall. The irregular structure may be a relic of a rapid, turbulent collapse of the envelope that left too little time to smooth out density irregularities in the initial core; such an envelope would also feed the disk unevenly and could seed episodic accretion.</p>
+							<p class="hl-ref"><a href="https://doi.org/10.3847/1538-4357/adb71f" target="_blank" rel="noopener">Tyagi et al. 2025, ApJ, 983, 110</a></p>
 						</div>
-						<div class="stat-box">
-							<span class="stat-number">10+</span>
-							<span class="stat-label">Active Projects</span>
+						<figure class="hl-fig">
+								<a href="images/highlights/hops370-spectrum.jpg" target="_blank" rel="noopener" title="Open full size"><picture><source type="image/webp" srcset="images/highlights/hops370-spectrum.webp"><img src="images/highlights/hops370-spectrum.jpg" alt="JWST 2.8 to 28 micron spectrum of HOPS 370 with ice absorption bands and emission lines labelled" width="1600" height="933" loading="lazy" decoding="async"></picture></a>
+								<figcaption>The JWST NIRSpec + MIRI spectrum of HOPS 370, with ice absorption bands and gas emission lines marked. Figure 2 of Tyagi et al. 2025, ApJ, 983, 110 (CC BY 4.0).</figcaption>
+							</figure>
+						<figure class="hl-fig">
+								<a href="images/highlights/hops370-ice-maps.jpg" target="_blank" rel="noopener" title="Open full size"><picture><source type="image/webp" srcset="images/highlights/hops370-ice-maps.webp"><img src="images/highlights/hops370-ice-maps.jpg" alt="Peak optical depth maps of H2O, 13CO2, CO and OCN- ice around HOPS 370" width="1400" height="1032" loading="lazy" decoding="async"></picture></a>
+								<figcaption>Peak optical-depth maps of H<sub>2</sub>O, <sup>13</sup>CO<sub>2</sub>, CO and OCN<sup>&minus;</sup> ice. Figure 5 of Tyagi et al. 2025, ApJ, 983, 110 (CC BY 4.0).</figcaption>
+							</figure>
+					</article>
+
+					<article class="hl hl-wide">
+						<div class="hl-text">
+							<h3>A nested outflow seen with JWST and ALMA</h3>
+							<p>Combining JWST (IPA) and ALMA (eDisk) observations of the very low-luminosity (0.2&nbsp;L<sub>&#9737;</sub>) Class&nbsp;0 protostar IRAS&nbsp;16253&minus;2429 reveals an outflow built like nested shells: a narrow [Fe&nbsp;II] jet inside a wide-angle H<sub>2</sub> wind inside the cold CO outflow. Higher-excitation H<sub>2</sub> lines are narrower (opening angle from about 40&deg; down to about 20&deg;) and faster (from 12.5 to 28.5&nbsp;km&nbsp;s<sup>&minus;1</sup>), pointing to a magnetohydrodynamic wind.</p>
+							<p class="hl-ref"><a href="https://doi.org/10.3847/1538-4357/ae4354" target="_blank" rel="noopener">Narang, Tyagi et al. 2026, ApJ, 1000, 184</a></p>
 						</div>
-					</div>
+						<figure class="hl-fig">
+								<a href="images/highlights/iras16253-nested.jpg" target="_blank" rel="noopener" title="Open full size"><picture><source type="image/webp" srcset="images/highlights/iras16253-nested.webp"><img src="images/highlights/iras16253-nested.jpg" alt="Three panels of IRAS 16253-2429: Spitzer image, ALMA CO velocity map and JWST colour composite of continuum, H2 and [Fe II]" width="1280" height="403" loading="lazy" decoding="async"></picture></a>
+								<figcaption>(a) Spitzer IRAC image; (b) ALMA <sup>12</sup>CO 2&ndash;1 velocity map (eDisk); (c) JWST composite of 4.17&nbsp;&micro;m continuum, H<sub>2</sub> S(11) and [Fe&nbsp;II]. Figure 1 of Narang et al. 2026, ApJ, 1000, 184 (CC BY 4.0).</figcaption>
+							</figure>
+					</article>
 				</section>
 
 				<!-- Research Areas -->
@@ -98,26 +137,14 @@
 
 						<div class="research-card">
 							<i class="fas fa-star research-card-icon"></i>
-							<h3>Star Formation</h3>
+							<h3>Star Formation in Filaments</h3>
 							<p>Multi-wavelength study of Galactic star formation mechanisms. Examining protostellar evolution, accretion processes, and the role of environment in stellar emergence within filamentary structures.</p>
-						</div>
-
-						<div class="research-card">
-							<i class="fas fa-compact-disc research-card-icon"></i>
-							<h3>Protoplanetary Disks</h3>
-							<p>Investigating the formation and evolution of protoplanetary disks around young stars. Understanding disk chemistry, dust evolution, and conditions for planet formation.</p>
 						</div>
 
 						<div class="research-card">
 							<i class="fas fa-satellite research-card-icon"></i>
 							<h3>Radio Astronomy</h3>
 							<p>Low radio-frequency perspective of protostellar jets and thermal emission using uGMRT. Combining radio interferometry with infrared and optical observations for comprehensive understanding.</p>
-						</div>
-
-						<div class="research-card">
-							<i class="fas fa-microscope research-card-icon"></i>
-							<h3>Instrumentation</h3>
-							<p>NIR/Optical instrument design and development. Contributing to the Multi-Object Infrared Spectrograph (MOIS) design team focusing on optical and software components.</p>
 						</div>
 					</div>
 				</section>
@@ -220,25 +247,21 @@
 						<h2>Contact Me</h2>
 						<dl class="alt">
 							<dt class="contact-label">
-							  <span class="fas fa-phone-alt" aria-hidden="true"></span>
-							  Phone
-							</dt>
-							<dd>+91 827 357 8118</dd>
-						  
-							<dt class="contact-label">
 							  <span class="fas fa-envelope-open-text" aria-hidden="true"></span>
 							  Email
 							</dt>
 							<dd>
-							  <a href="mailto:tyagihimanshu027@gmail.com">tyagihimanshu027@gmail.com</a>
-							</dd>
+							<a href="mailto:himanshu.tyagi@utoledo.edu">himanshu.tyagi@utoledo.edu</a><br>
+							<a href="mailto:tyagihimanshu027@gmail.com">tyagihimanshu027@gmail.com</a>
+						</dd>
 						  </dl>
 						  
 						<ul class="icons">
-							<li><a href="https://x.com/Its_him_t" class="icon brands fa-twitter alt" title="Twitter Profile"><span class="label">Twitter</span></a></li>
-							<li><a href="https://github.com/its-him" class="icon brands fa-github alt" title="GitHub Profile"><span class="label">GitHub</span></a></li>
-							<li><a href="https://www.linkedin.com/in/himanshu-tyagi-3527431b3/" class="icon brands fa-linkedin alt" title="LinkedIn Profile"><span class="label">LinkedIn</span></a></li>
-							<li><a href="https://www.researchgate.net/profile/Himanshu-Tyagi-18" class="icon brands fa-researchgate alt" title="ResearchGate Profile"><span class="label">ResearchGate</span></a></li>
+							<li><a href="https://orcid.org/0000-0002-9497-8856" target="_blank" rel="noopener noreferrer" class="icon brands fa-orcid alt" title="ORCID Profile"><span class="label">ORCID</span></a></li>
+						<li><a href="https://x.com/Its_him_t" target="_blank" rel="noopener noreferrer" class="icon brands fa-twitter alt" title="Twitter Profile"><span class="label">Twitter</span></a></li>
+							<li><a href="https://github.com/its-him" target="_blank" rel="noopener noreferrer" class="icon brands fa-github alt" title="GitHub Profile"><span class="label">GitHub</span></a></li>
+							<li><a href="https://www.linkedin.com/in/himanshu-tyagi-3527431b3/" target="_blank" rel="noopener noreferrer" class="icon brands fa-linkedin alt" title="LinkedIn Profile"><span class="label">LinkedIn</span></a></li>
+							<li><a href="https://www.researchgate.net/profile/Himanshu-Tyagi-18" target="_blank" rel="noopener noreferrer" class="icon brands fa-researchgate alt" title="ResearchGate Profile"><span class="label">ResearchGate</span></a></li>
 						</ul>
 					</section>
 					<p class="copyright">&copy; Himanshu Tyagi. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
@@ -247,18 +270,16 @@
 		</div>
 
 	<!-- Scripts -->
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/jquery.scrollex.min.js"></script>
-		<script src="assets/js/jquery.scrolly.min.js"></script>
-		<script src="assets/js/browser.min.js"></script>
-		<script src="assets/js/breakpoints.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/main.js"></script>
+		<script defer src="assets/js/jquery.min.js"></script>
+		<script defer src="assets/js/jquery.scrollex.min.js"></script>
+		<script defer src="assets/js/jquery.scrolly.min.js"></script>
+		<script defer src="assets/js/browser.min.js"></script>
+		<script defer src="assets/js/breakpoints.min.js"></script>
+		<script defer src="assets/js/util.js"></script>
+		<script defer src="assets/js/main.js"></script>
 		<script>
 			document.addEventListener('DOMContentLoaded', function() { document.body.classList.remove('is-preload'); });
-			window.ontouchmove = function() { return false; }
-			window.onorientationchange = function() { document.body.scrollTop = 0; }
 		</script>
 
 </body>
-</html>
+</html>
